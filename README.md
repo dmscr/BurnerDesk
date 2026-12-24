@@ -31,7 +31,7 @@ Incognito still shows sites your usual canvas and WebGL fingerprint. BurnerDesk 
 2. Open `chrome://extensions` and turn on **Developer mode**.
 3. Click **Load unpacked** and select the `BurnerDesk` folder.
 
-Requires Chrome 123 or later.
+> **Requires *Chrome 123* or later.**
 
 ## Usage
 
