@@ -1,0 +1,19 @@
+{
+  "manifest_version": 3,
+  "name": "BurnerDesk",
+  "version": "0.1.0",
+  "description": "Open suspicious links in a sandboxed burner tab with cookie blocking, fingerprint noise and cleanup on close.",
+  "minimum_chrome_version": "123",
+  "permissions": ["browsingData", "contextMenus", "cookies", "declarativeNetRequest", "history", "scripting", "storage", "webNavigation", "webRequest"],
+  "host_permissions": ["<all_urls>"],
+  "background": { "service_worker": "src/background.js" },
+  "action": { "default_title": "BurnerDesk", "default_popup": "popup/popup.html" },
+  "content_scripts": [{
+    "matches": ["http://*/*", "https://*/*"],
+    "js": ["src/shield.js"],
+    "run_at": "document_start",
+    "world": "MAIN",
+    "all_frames": true,
+    "match_origin_as_fallback": true
+  }]
+}
