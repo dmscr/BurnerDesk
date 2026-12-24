@@ -1,4 +1,11 @@
 # BurnerDesk
+<img width="325" height="193" alt="image" src="https://github.com/user-attachments/assets/224256be-6007-4de6-a649-7e8ba1ea95a4" />
+
+
+![Manifest V3](https://img.shields.io/badge/Manifest-V3-blue)
+![License](https://img.shields.io/badge/License-MIT-green)
+![Size](https://img.shields.io/badge/Size-Tiny-lightgrey)
+
 
 A one-click quarantine tab for links you don't trust.
 
