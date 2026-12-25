@@ -15,7 +15,7 @@ A one-click quarantine tab for links you don't trust.
 
 Incognito still shows sites your usual canvas and WebGL fingerprint. BurnerDesk opens a link in a tab that is sandboxed, stripped of cookies, given noisy fingerprint readbacks and cleaned up when closed.
 
-> **Status:** early version (0.1.0). It is not an antivirus, VPN or virtual machine. Don't rely on it against browser exploits or targeted attacks.
+> **Status:** future early version (0.1.0). Will not be an antivirus, VPN or virtual machine. Don't rely on it against browser exploits or targeted attacks.
 
 ## Features
 
